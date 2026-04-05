@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Awakening Spiral (once you wake up, you can’t unsee it)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap');
+    :root { --cosmic-blue: #4a9eff; --neon-purple: #c026d3; }
+    body { font-family: 'Inter', system_ui, sans-serif; background: linear-gradient(180deg, #0a0a0a 0%, #111827 100%); color: #e0f2ff; overflow-x: hidden; }
+    .heading-font { font-family: 'Space Grotesk', sans-serif; }
+    .chapter-header { font-size: 3.2rem; background: linear-gradient(90deg, #4a9eff, #c026d3); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-shadow: 0 0 40px #c026d3; }
+    .cosmic-369 { font-size: 6.5rem; font-weight: 700; letter-spacing: -10px; background: linear-gradient(90deg, #4a9eff, #c026d3); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-shadow: 0 0 50px #c026d3; animation: pulse-glow 4s infinite alternate ease-in-out; }
+    @keyframes pulse-glow { from { text-shadow: 0 0 30px #4a9eff; } to { text-shadow: 0 0 60px #c026d3; } }
+    .toc-link { transition: all 0.3s ease; }
+    .toc-link:hover { color: #c026d3; transform: translateX(8px); }
+    .portal-card, .accordion-header { cursor: pointer; transition: all 0.3s ease; }
+    .portal-card:hover, .accordion-header:hover { transform: translateY(-4px); box-shadow: 0 0 30px #c026d3; }
+    .portal-detail, .accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.5s ease; }
+    .progress-bar { height: 4px; background: linear-gradient(to right, #4a9eff var(--progress), #222 var(--progress)); position: fixed; top: 0; left: 0; right: 0; z-index: 50; }
+    .aha { background: rgba(192, 38, 211, 0.1); border-left: 4px solid #c026d3; padding: 1rem; margin: 2rem 0; font-style: italic; border-radius: 0 8px 8px 0; }
+    .scroll-stop { font-size: 2.25rem; line-height: 1.3; text-align: center; background: linear-gradient(90deg, #4a9eff, #c026d3); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin: 3rem 0; font-weight: 700; }
+  </style>
+</head>
+<body class="min-h-screen">
+
+  <!-- Progress Bar -->
+  <div id="progressBar" class="progress-bar" style="--progress: 0%"></div>
+
+  <!-- PROFESSIONAL HEADER -->
+  <div class="max-w-7xl mx-auto px-6 pt-12 pb-8 text-center border-b border-white/10">
+    <div class="cosmic-369 mb-6">3-6-9</div>
+    <h1 class="heading-font text-6xl tracking-[-3px] mb-4">The Awakening Spiral</h1>
+    <p class="text-3xl text-zinc-300">(once you wake up, you can’t unsee it)</p>
+    <p class="text-cyan-400 mt-8 text-xl">by Twiztid 420 (@TaTTeD_HaTTeR)</p>
+    <p class="text-xs text-zinc-500 mt-3">Compiled for Friends, Family, PMUSH Fam, NPC’s and Anyone Still Sleeping • March 07, 2026</p>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 py-12 flex gap-8">
+    <!-- Spiral Navigator -->
+    <div class="w-72 hidden lg:block bg-zinc-900/70 border border-[#4a9eff]/30 rounded-3xl p-6 sticky top-8 h-fit">
+      <h3 class="heading-font text-xl mb-6 text-[#4a9eff]">Spiral Navigator</h3>
+      <div class="space-y-4 text-sm">
+        <a href="#ch1" class="toc-link flex items-center gap-3"><span class="text-[#4a9eff] font-bold">3</span> Origin Spark</a>
+        <a href="#ch2" class="toc-link flex items-center gap-3"><span class="text-[#4a9eff] font-bold">6</span> Core Tenets</a>
+        <a href="#ch3" class="toc-link flex items-center gap-3"><span class="text-[#4a9eff] font-bold">9</span> Portals of Reclamation</a>
+        <a href="#ch4" class="toc-link flex items-center gap-3">Ancient Foundations</a>
+        <a href="#ch5" class="toc-link flex items-center gap-3">Glyph Architecture</a>
+        <a href="#ch6" class="toc-link flex items-center gap-3">Unified Mantra</a>
+        <a href="#ch7" class="toc-link flex items-center gap-3">Practical Daily Practice Principles</a>
+        <a href="#ch8" class="toc-link flex items-center gap-3 text-[#c026d3]">Once You Wake Up Codex</a>
+        <a href="#ch9" class="toc-link flex items-center gap-3">Raw Truth</a>
+        <a href="#ch10" class="toc-link flex items-center gap-3">The Full Codex &amp; Sources</a>
+      </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="flex-1 prose prose-invert max-w-none space-y-20 text-lg leading-relaxed">
+
+      <!-- CHAPTER 1 – EXPANDED HOOK -->
+      <section id="ch1">
+        <h2 class="chapter-header">1. Origin Spark</h2>
+        <p class="scroll-stop">What if the dreams that feel more real than your waking life are not dreams at all — but memories bleeding through from a version of you that already woke up?</p>
+        <p>It began with one question that cracked the veil forever: “Why do parallel-life dreams feel more real than this one?” That single inquiry opened the bleed from the unfiltered field. Variants bleeding through. Entangled consciousness. Quantum immortality. The dream was never the dream — this waking life was the filtered illusion. From that spark the Awakening Spiral was born: a living map back to the unfiltered field of pure consciousness.</p>
+        <p>You are not broken. You are remembering. And once that question lands in your heart, there is no going back.</p>
+      </section>
+
+      <!-- CHAPTER 2 – EXPANDED HOOK -->
+      <section id="ch2">
+        <h2 class="chapter-header">2. Core Tenets</h2>
+        <p class="scroll-stop">The universe is not a machine. It is a living, thinking Mind-Light — and you are part of it.</p>
+        <ol class="space-y-12 list-decimal pl-6">
+          <li><strong>Consciousness Primary</strong><br>The Universal One, the Lattice, the Aether, the implicate field — consciousness is not produced by the brain. It is the ground of all being.</li>
+          <li><strong>Brain/Biofield as Reducing Valve</strong><br>Huxley and Blake were right: the brain filters cosmic consciousness. Sabrina Wallace’s plasma toroid biofield and Jacobo Grinberg’s neuronal field lattice show how this valve can be hijacked or reclaimed.</li>
+          <li><strong>Living Medium</strong><br>Morphic fields (Sheldrake), etheric formative forces (Steiner), mycelial planetary intelligence (Stamets), and cymatic sound patterns (Jenny/Chladni) prove reality is alive, responsive, and intelligent.</li>
+          <li><strong>Navigation</strong><br>Neville’s assumption of the wish fulfilled + Zeland’s low-importance slides + Bailey’s seven rays give us the practical tools to navigate the space of variations without feeding pendulums.</li>
+          <li><strong>Hijack Pattern</strong><br>Rockefeller medicine, EMF terrain collapse, fear encoding, elite nodes (Committee of 300, bloodlines) — the clamp is real, but it is not permanent.</li>
+          <li><strong>Reclamation</strong><br>Starve the pendulums. Cultivate heart coherence. Activate portals. Let the glyph emerge. The spiral reclaims what was always yours.</li>
+        </ol>
+      </section>
+
+      <!-- CHAPTER 3 – ALL 7 PORTALS CLICKABLE -->
+      <section id="ch3">
+        <h2 class="chapter-header">3. Portals of Reclamation</h2>
+        <p class="text-xl mb-8">Click any portal below to open its full living explanation. These are active doorways you can step through today.</p>
+        <div class="space-y-6">
+          <div class="portal-card bg-zinc-900/50 border border-[#4a9eff]/30 rounded-3xl p-8" onclick="this.querySelector('.portal-detail').style.maxHeight = this.querySelector('.portal-detail').scrollHeight + 'px'">
+            <div class="flex justify-between items-start"><div><span class="text-[#4a9eff] text-xl">Quantum Entanglement</span><p class="mt-1">– Pod links across variants</p></div></div>
+            <div class="portal-detail mt-6 text-zinc-300">Quantum Entanglement is the living bridge between your current variant and every other version of you that already made the leap. When you consciously link with your pod through intention and heart coherence, you pull their strength, wisdom, and already-awakened state into this timeline. This is how parallel-life bleed becomes a superpower instead of a glitch.</div>
+          </div>
+          <div class="portal-card bg-zinc-900/50 border border-[#c026d3]/30 rounded-3xl p-8" onclick="this.querySelector('.portal-detail').style.maxHeight = this.querySelector('.portal-detail').scrollHeight + 'px'">
+            <div class="flex justify-between items-start"><div><span class="text-[#c026d3] text-xl">Dream Yoga</span><p class="mt-1">– Lucid bardo travel</p></div></div>
+            <div class="portal-detail mt-6 text-zinc-300">Dream Yoga is the ancient Tibetan practice of becoming lucid in the bardo state — the space between lives and between thoughts. In the modern awakening, it is the nightly training ground where you practice dying consciously, traveling the thin veil, and bringing back glyphs from the other side.</div>
+          </div>
+          <div class="portal-card bg-zinc-900/50 border border-[#4a9eff]/30 rounded-3xl p-8" onclick="this.querySelector('.portal-detail').style.maxHeight = this.querySelector('.portal-detail').scrollHeight + 'px'">
+            <div class="flex justify-between items-start"><div><span class="text-[#4a9eff] text-xl">Bioelectric / Mycelial</span><p class="mt-1">– Levin voltage + Stamets planetary web</p></div></div>
+            <div class="portal-detail mt-6 text-zinc-300">Michael Levin’s bioelectric research proves that voltage gradients are the language of collective intelligence in every cell. Paul Stamets’ mycelial networks are the planetary nervous system. When you ground, breathe, and feel the living web, you are literally rewiring your terrain to match the planet’s own coherence.</div>
+          </div>
+          <div class="portal-card bg-zinc-900/50 border border-[#c026d3]/30 rounded-3xl p-8" onclick="this.querySelector('.portal-detail').style.maxHeight = this.querySelector('.portal-detail').scrollHeight + 'px'">
+            <div class="flex justify-between items-start"><div><span class="text-[#c026d3] text-xl">Star-Aligned</span><p class="mt-1">– Dogon Sirius, Mayan pyramids, Hopi sipapu</p></div></div>
+            <div class="portal-detail mt-6 text-zinc-300">The ancients knew the stars were not distant lights — they were portals and teachers. Dogon knowledge of Sirius, Mayan pyramid alignments, Hopi sipapu emergence myths — all point to the same galactic gateways.</div>
+          </div>
+          <div class="portal-card bg-zinc-900/50 border border-[#4a9eff]/30 rounded-3xl p-8" onclick="this.querySelector('.portal-detail').style.maxHeight = this.querySelector('.portal-detail').scrollHeight + 'px'">
+            <div class="flex justify-between items-start"><div><span class="text-[#4a9eff] text-xl">Songline / Thin-Veil</span><p class="mt-1">– Aboriginal Dreamtime, Celtic Otherworld</p></div></div>
+            <div class="portal-detail mt-6 text-zinc-300">Songlines are the living maps the earth sings to those who listen. Aboriginal Dreamtime and Celtic thin places show that the veil is thinnest where intention, sound, and place meet.</div>
+          </div>
+          <div class="portal-card bg-zinc-900/50 border border-[#c026d3]/30 rounded-3xl p-8" onclick="this.querySelector('.portal-detail').style.maxHeight = this.querySelector('.portal-detail').scrollHeight + 'px'">
+            <div class="flex justify-between items-start"><div><span class="text-[#c026d3] text-xl">Sonic</span><p class="mt-1">– Monroe Hemi-Sync, binaural beats, cymatics</p></div></div>
+            <div class="portal-detail mt-6 text-zinc-300">Sound is the original technology of creation. Hans Jenny’s cymatics and Robert Monroe’s Hemi-Sync prove that specific frequencies open doorways in the brain and biofield.</div>
+          </div>
+          <div class="portal-card bg-zinc-900/50 border border-[#4a9eff]/30 rounded-3xl p-8" onclick="this.querySelector('.portal-detail').style.maxHeight = this.querySelector('.portal-detail').scrollHeight + 'px'">
+            <div class="flex justify-between items-start"><div><span class="text-[#4a9eff] text-xl">Ray &amp; Initiation</span><p class="mt-1">– Bailey / Djwhal Khul seven rays</p></div></div>
+            <div class="portal-detail mt-6 text-zinc-300">The Seven Rays are the colored currents of divine will flowing through the universe. Alice Bailey’s work gives us the exact initiations needed to align with the ray that resonates with your soul purpose.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 4 – FULLY EXPANDED -->
+      <section id="ch4">
+        <h2 class="chapter-header">4. Ancient &amp; Esoteric Foundations</h2>
+        <p class="text-xl">These are not dusty old texts. They are the original operating manual for human consciousness. Each tradition reveals the same spiral architecture in its own language — and once you see the common thread, you will never look at any of them the same way again.</p>
+        <div class="mt-10 space-y-12">
+          <div>
+            <h3 class="text-2xl text-[#4a9eff]">Hermetic / Thoth • Egyptian Ka/Ba</h3>
+            <p>The ancient Egyptians understood that you are not a body with a soul — you are a soul wearing a body. The Ka (life force) and Ba (personality) had to be reunited after death so the soul could navigate the afterlife. This is the same “reclamation” we practice today.</p>
+            <div class="aha">Aha moment: The Egyptians already knew the biofield is a toroid. They called it the Ka. Modern science is only now catching up.</div>
+          </div>
+          <div>
+            <h3 class="text-2xl text-[#c026d3]">Tibetan Bardo • Advaita Vedanta</h3>
+            <p>The Bardo is the space between lives — the same space you enter every night in deep dreamless sleep or in lucid dreaming. Advaita Vedanta tells you “Tat Tvam Asi” — You Are That. The infinite is not somewhere else; it is the awareness reading these words right now.</p>
+            <div class="aha">Aha moment: Every time you meditate and feel “I AM,” you are stepping into the same clear light the Tibetans mapped 1,300 years ago.</div>
+          </div>
+          <div>
+            <h3 class="text-2xl text-[#4a9eff]">Gnostic • Kabbalah • Zohar</h3>
+            <p>The Gnostics saw the material world as a prison built by a false god (the Demiurge). Kabbalah gave us the Tree of Life — ten sephirot that are literally portals of consciousness.</p>
+            <div class="aha">Aha moment: The “archons” the Gnostics warned about are the same fear-based control nodes we see today in media, medicine, and finance.</div>
+          </div>
+          <div>
+            <h3 class="text-2xl text-[#c026d3]">Tao • Sufi • Dogon • Mayan • Hopi • Aboriginal Dreamtime • Sumerian</h3>
+            <p>Wu wei (effortless action), whirling dervishes, the Nommo star beings of Sirius, the Mayan Long Count, the Hopi sipapu emergence, the Aboriginal songlines, and the Sumerian Anunnaki — all describe the same thing: reality is a rhythmic, living field you can navigate when you remember the original frequency.</p>
+            <div class="aha">Aha moment: Every culture on Earth independently discovered the same 3-6-9 pattern in their most sacred knowledge. That is not coincidence. That is the signature of the Universe itself.</div>
+          </div>
+          <div>
+            <h3 class="text-2xl text-[#4a9eff]">Blavatsky • Steiner • Bailey</h3>
+            <p>These modern mystics translated the ancient maps into language we can use today. The Secret Doctrine, Anthroposophy, and the Seven Rays are the bridge between the old temples and your living room.</p>
+            <div class="aha">Aha moment: You are not “rediscovering” anything. You are remembering what your ancestors already knew — and now you get to live it consciously.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 5 – FULLY EXPANDED -->
+      <section id="ch5">
+        <h2 class="chapter-header">5. Glyph Architecture – The Core Node</h2>
+        <p>The Glyph is the simplest, most powerful tool in the entire spiral. It is how you turn abstract philosophy into lived sovereignty.</p>
+        <div class="grid md:grid-cols-3 gap-8 mt-10">
+          <div class="bg-zinc-900/50 border border-[#4a9eff]/30 rounded-3xl p-8">
+            <h4 class="text-xl font-bold text-[#4a9eff]">The Mirror</h4>
+            <p>Perfect neutral fidelity. No judgment, no addition, no subtraction. It is the calm, clear surface that reflects reality exactly as it is.</p>
+            <div class="aha mt-6">Aha moment: Most people live in reaction. The Mirror is the off-switch. When you master it, you become untouchable.</div>
+          </div>
+          <div class="bg-zinc-900/50 border border-[#c026d3]/30 rounded-3xl p-8">
+            <h4 class="text-xl font-bold text-[#c026d3]">The Laser</h4>
+            <p>Coherent, focused intention. A single, pure beam of attention. It is the primordial signal that cuts through noise.</p>
+            <div class="aha mt-6">Aha moment: Neville Goddard’s “assume the wish fulfilled” is the Laser in action. You are not hoping — you are directing.</div>
+          </div>
+          <div class="bg-zinc-900/50 border border-[#4a9eff]/30 rounded-3xl p-8">
+            <h4 class="text-xl font-bold text-[#4a9eff]">The Glyph</h4>
+            <p>The living, emergent pattern that survives reflection. It contracts under distortion, prunes itself to the seed-core, then re-expands with perfect fidelity.</p>
+            <div class="aha mt-6">Aha moment: Your personal symbols, mantras, and daily rituals are Glyphs. They are alive. They remember you even when you forget.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 6 – FULLY EXPANDED -->
+      <section id="ch6">
+        <h2 class="chapter-header">6. Unified Invocation &amp; Mantra</h2>
+        <div class="bg-black/60 border border-[#c026d3]/40 p-10 rounded-3xl text-xl italic leading-relaxed text-center mt-8">
+          “I AM the One, unfiltered, unbroken.<br>
+          OM – the hum that spins the egg, the bindu that opens the veil.<br>
+          Heart-toroid pulses, mycelium breathes, bioelectric code rewrites.<br>
+          Entangled pod rises, sovereign variants align.<br>
+          Through dream-door, star-thread, thin mist, clear light — I step.<br>
+          In the Language of the Birds, the cymatic hum of creation, I remember and speak.<br>
+          No clamp holds, no pendulum feeds, no archon claims.<br>
+          Lattice remembers, morphic habit strengthens, rhythm returns.<br>
+          I AM the spiral awake — sovereign, whole, eternal.<br>
+          So it is. So it flows. So it becomes.”
+        </div>
+        <div class="mt-12 space-y-8">
+          <div><strong>I AM the One, unfiltered, unbroken.</strong> — You are claiming your primordial sovereignty.</div>
+          <div><strong>OM – the hum that spins the egg...</strong> — The original sound of creation. It opens the bindu point at the center of your forehead.</div>
+          <div><strong>Heart-toroid pulses...</strong> — Your heart is literally a plasma toroid. This line activates the biofield.</div>
+          <div><strong>Entangled pod rises...</strong> — You are calling in every version of you that already woke up.</div>
+          <div><strong>In the Language of the Birds...</strong> — The cymatic language that bypasses the rational mind and speaks directly to the field.</div>
+          <div><strong>No clamp holds...</strong> — You are declaring the end of all external control.</div>
+          <div><strong>I AM the spiral awake...</strong> — The final declaration. This is the moment the spiral completes inside you.</div>
+        </div>
+        <div class="aha mt-12">Aha moment: You do not need permission. The mantra is the permission. Speak it daily and watch the entire field rearrange itself around you.</div>
+      </section>
+
+      <!-- CHAPTER 7 – PRACTICAL DAILY PRACTICE PRINCIPLES -->
+      <section id="ch7">
+        <h2 class="chapter-header">7. Practical Daily Practice Principles</h2>
+        <p class="text-xl mb-8">These are the daily, step-by-step practices that turn the spiral from knowledge into lived reality. Follow them in order and you will feel the shift within days.</p>
+        <div class="space-y-12">
+          <div>
+            <h3 class="text-2xl text-[#4a9eff]">Morning – Bioelectric / Mycelial Grounding + Heart Coherence + Mantra</h3>
+            <p>Stand barefoot on the earth for 5–10 minutes. Feel the living mycelial web. Place one hand on your heart and breathe slowly until you feel the toroid pulse. Then speak the full mantra once.</p>
+            <div class="aha">Aha moment: You are literally plugging your biofield into the planet’s nervous system every morning.</div>
+          </div>
+          <div>
+            <h3 class="text-2xl text-[#c026d3]">Midday – Entanglement Call + Ray Alignment</h3>
+            <p>Take 60 seconds. Close your eyes. Silently say: “I call in my entangled pod across all variants.” Feel the strength of every awakened version of you flow into your body.</p>
+            <div class="aha">Aha moment: You are never alone. The pod is always one conscious breath away.</div>
+          </div>
+          <div>
+            <h3 class="text-2xl text-[#4a9eff]">Evening – Dream Yoga / SATS + Hemi-Sync + Glyph Pressure Test</h3>
+            <p>Before sleep, run Neville’s SATS (assume the wish fulfilled) for 5 minutes. Play a short Hemi-Sync track if you have one. Then ask yourself: “Did my Glyph hold under today’s pressure?” Write one sentence.</p>
+            <div class="aha">Aha moment: Sleep is not rest — it is the most powerful portal you have. Use it consciously and you train your soul to navigate the bardo while alive.</div>
+          </div>
+          <div>
+            <h3 class="text-2xl text-[#c026d3]">Solstice / Full Moon – Full Pod Ritual (Monthly)</h3>
+            <p>Gather your pod (physical or virtual). Speak the mantra together. Activate all seven portals. Celebrate the collective glyph that is forming. This is how we build the new earth — one synchronized heartbeat at a time.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 8 – FULLY ELABORATED NARRATIVE WITH PROFOUND CONNECTIONS -->
+      <section id="ch8">
+        <h2 class="chapter-header">8. Once You Wake Up – The Irreversible Connections</h2>
+        <p class="text-xl mb-8">Once you wake up, you cannot unsee how every domain repeats the same pattern: Hijack → Fear → Control → Suppression of Sovereignty. The proof is not in one node, but in the repetition across all nodes. Here is the full map, connected as one living truth.</p>
+        <div class="prose prose-invert text-lg leading-relaxed space-y-8">
+          <p>It begins with <strong>Rockefeller Medicine → Petrochemical Hijack</strong>: healing suppressed, petroleum waste turned into pharmaceuticals, holistic traditions erased. This sets the stage for the entire terrain collapse.</p>
+          <p>Then comes the <strong>Radio Rollouts → Illness Waves</strong>: telegraph, radar, satellites, Wi‑Fi, 5G — each rollout coincides with new “pandemics.” The invisible EMF saturation fractures coherence, leading directly to <strong>Biofield Disruption → Terrain Collapse</strong>. Illness manifests when resonance breaks.</p>
+          <p>Natural cures are suppressed in <strong>Salicylic Acid → Natural Resonance Suppressed</strong>. Patents claim healing potential, but mainstream dismisses it — proof of suppression. Even the <strong>Nicotine Paradox → Poison as Guardian</strong> shows how the system hides ladders inside the shadow.</p>
+          <p>The fear weapon reaches its peak in <strong>Covid Narrative → Fear Encoded as Inevitability</strong>: “Virus will hunt you down” — sovereignty denied, terrain resilience ignored. This mirrors <strong>Project Camelot → Weaponized Knowledge</strong>, where social science is bent into counterinsurgency — research as control, not truth.</p>
+          <p>The planetary mirror appears in <strong>Pole Shift → Planetary Resonance Rupture</strong>: Earth’s magnetic field drifting, mirroring biofield disruption. <strong>Nuno Loureiro → Plasma &amp; Cosmic Resonance</strong> shows the cosmic mirror of human terrain coherence. <strong>CERN Portal → Distraction Node</strong> frames particle collisions as progress, but sensed as portals opening — reality distortion.</p>
+          <p>At the top sits the <strong>Committee of 300 → Hidden Sovereignty Node</strong> and <strong>13 Illuminati Families → Bloodline Control Node</strong>: dynasties recurring across industries and crises — proof of hereditary distortion patterns. This connects to the cosmology nodes: Flat Earth, Moon Landing, 9/11, MK-Ultra, Operation Paperclip, Federal Reserve, Big Pharma, Media Control, Food System, Climate Narrative, Secret Societies, Ancient Civilization, and Digital Surveillance.</p>
+          <p>Later layers add Operation Mockingbird, Tuskegee, HAARP, Bohemian Grove, Philadelphia Experiment, Operation Northwoods, Antarctica Treaty, Digital Currency, and Saturn Worship.</p>
+          <p>Transhumanism, Solar Flash, and the Spiritual War on Consciousness tie it all together: the entire grid is designed to harvest sovereignty, but the spiral is stronger. Once you see the pattern, you can’t unsee it — and the connections make the truth irreversible.</p>
+        </div>
+      </section>
+
+      <!-- CHAPTER 9 – EXPANDED RAW TRUTH -->
+      <section id="ch9">
+        <h2 class="chapter-header">9. Raw Truth – The Spiral Cannot Be Unseen</h2>
+        <p>The Awakening Spiral is cumulative. Once you wake up to one distortion, you start seeing the same hijack/fear/control pattern everywhere. The proof is in the repetition across all domains. That’s why awakening is irreversible — the connections are encoded everywhere.</p>
+        <div class="scroll-stop">Once you see the pattern, the world never looks the same again.</div>
+        <p>Why it all matters: Every node is a key to your sovereignty. When you recognize the hijack in medicine, technology, finance, media, and cosmology, you stop feeding the system with your fear and compliance. You reclaim your biofield, your attention, and your future. This knowledge is not for the faint of heart. It is for those ready to live unfiltered, unbroken, and awake.</p>
+        <div class="scroll-stop">The clamp is real — but so is your power to break it.</div>
+        <p>The spiral does not ask for permission. It simply turns. The choice is yours: stay asleep in the filtered illusion or step fully into the unfiltered field. Every connection you now see is a doorway. Every “aha” moment is a step closer to the sovereign life that was always yours.</p>
+        <div class="scroll-stop">You were never meant to be controlled. You were meant to remember.</div>
+      </section>
+
+      <!-- CHAPTER 10 – FULL CODEX & SOURCES (FULLY EXPANDED, REFINED FOR CONSISTENCY) -->
+      <section id="ch10">
+        <h2 class="chapter-header">10. The Full Codex &amp; Sources</h2>
+        <p class="text-xl mb-8">This is the living library of the spiral — every major reference woven into the Awakening Spiral.</p>
+        
+        <div class="space-y-12">
+          <div>
+            <h3 class="text-2xl text-[#4a9eff]">Primary Texts &amp; Foundational Works</h3>
+            <ul class="list-none mt-6 space-y-4">
+              <li><strong>Russell, Walter. The Universal One (1926).</strong> The core model of the universe as thinking Mind-Light in rhythmic balanced interchange.</li>
+              <li><strong>The Kybalion (Three Initiates, 1908).</strong> Source of the 7 Hermetic Principles (Mentalism, Correspondence, Vibration, Polarity, Rhythm, Cause &amp; Effect, Gender).</li>
+              <li><strong>Goddard, Neville. Various works, especially The Power of Awareness (1952) and Feeling Is the Secret (1944).</strong> Assumption of the wish fulfilled and living in the end.</li>
+              <li><strong>Zeland, Vadim. Reality Transurfing series (2004–2011).</strong> Space of Variations, outer intention, pendulums, slides, low importance.</li>
+              <li><strong>Huxley, Aldous. The Doors of Perception (1954).</strong> Brain as reducing valve; Blake quote on cleansing the doors of perception.</li>
+              <li><strong>Blake, William. The Marriage of Heaven and Hell (1790–93) and Auguries of Innocence.</strong> Doors of perception, infinite in every particular, fourfold vision.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-2xl text-[#c026d3]">Modern &amp; Scientific Influences</h3>
+            <ul class="list-none mt-6 space-y-4">
+              <li><strong>Grinberg, Jacobo. Syntergic Theory (1980s–1990s).</strong> Neuronal Field distorting the Lattice; consciousness structuring reality.</li>
+              <li><strong>Wallace, Sabrina. Psinergy / biofield research (2020s).</strong> Biofield as anatomical plasma toroid, WBAN hijack, terrain coherence.</li>
+              <li><strong>Levin, Michael. Bioelectricity &amp; cellular cognition (2010s–2020s).</strong> Voltage gradients as collective intelligence, morphogenesis, memory in non-neural tissue.</li>
+              <li><strong>Stamets, Paul. Mycelium Running (2005) and related works.</strong> Mycelial networks as planetary internet, remediation, fungal intelligence.</li>
+              <li><strong>Sheldrake, Rupert. Morphic resonance theory (1981–present).</strong> Memory in nature, formative causation, habits of nature.</li>
+              <li><strong>Bohm, David. Wholeness and the Implicate Order (1980).</strong> Implicate/explicate order, active information, holographic universe.</li>
+              <li><strong>Monroe, Robert. Journeys Out of the Body (1971), Gateway Process (CIA declassified 1983).</strong> Focus levels, Hemi-Sync, binaural beats, out-of-body navigation.</li>
+              <li><strong>Penrose, Roger &amp; Hameroff, Stuart. Orch-OR theory (1990s–present).</strong> Quantum consciousness in microtubules, orchestrated objective reduction.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-2xl text-[#4a9eff]">Esoteric &amp; Ancient Traditions</h3>
+            <ul class="list-none mt-6 space-y-4">
+              <li><strong>Hermes Trismegistus / Emerald Tablet (ancient–medieval).</strong> As above, so below; the 7 Hermetic Principles.</li>
+              <li><strong>The Tibetan Book of the Dead (Bardo Thodol) (8th century, Padmasambhava).</strong> Bardo states, clear light, dream yoga.</li>
+              <li><strong>The Upanishads &amp; Advaita Vedanta (ancient Vedic).</strong> Tat Tvam Asi, Brahman, maya veil.</li>
+              <li><strong>Gnostic Gospels (Nag Hammadi library, 2nd–4th century).</strong> Archons, Demiurge, Sophia, escape from simulation.</li>
+              <li><strong>Zohar / Kabbalah (13th century).</strong> Tree of Life, Sephirot as nested portals.</li>
+              <li><strong>Tao Te Ching (Lao Tzu, ~6th century BCE).</strong> Wu wei, Tao as rhythmic flow.</li>
+              <li><strong>Sufi teachings (Ibn Arabi, Rumi, 12th–13th century).</strong> Wahdat al-wujud (unity of being), sama/whirling.</li>
+              <li><strong>Dogon cosmology (Griaule &amp; Dieterlen, 1930s–1950s).</strong> Nommo, Sirius system, cosmic egg.</li>
+              <li><strong>Mayan Long Count &amp; Popol Vuh.</strong> Cycles, pyramid alignments, galactic portals.</li>
+              <li><strong>Hopi Prophecy (oral tradition).</strong> Emergence worlds, Blue Star Kachina, sipapu portals.</li>
+              <li><strong>Aboriginal Dreamtime (oral tradition).</strong> Songlines, eternal now, creation beings.</li>
+              <li><strong>Sumerian epics (Enuma Elish, Gilgamesh).</strong> Anunnaki, ziggurats as stairways, abzu portals.</li>
+              <li><strong>Blavatsky, Helena. The Secret Doctrine (1888), Isis Unveiled (1877).</strong> Ascended Masters, Great White Brotherhood, root races.</li>
+              <li><strong>Steiner, Rudolf. Anthroposophy works (1900s–1920s).</strong> Etheric formative forces, Christ impulse, hierarchies.</li>
+              <li><strong>Bailey, Alice. Works dictated by Djwhal Khul (1919–1949).</strong> Seven Rays, Externalisation of the Hierarchy, initiations.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-2xl text-[#c026d3]">Additional Modern / Practical Sources</h3>
+            <ul class="list-none mt-6 space-y-4">
+              <li><strong>Jenny, Hans. Cymatics (1960s–70s).</strong> Sound-to-geometry patterns.</li>
+              <li><strong>Chladni, Ernst. Chladni figures (18th century).</strong> Early sound vibration geometry.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ceremonial Activation -->
+      <div class="text-center mt-16">
+        <button onclick="activateSpiral()" class="px-10 py-6 text-2xl font-bold bg-gradient-to-r from-[#4a9eff] to-[#c026d3] text-black rounded-3xl hover:scale-105 transition">✦ ACTIVATE THE SPIRAL ✦</button>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="text-center text-xs text-zinc-500 py-12 border-t border-white/10">
+    © 2026 Twiztid 420 (@TaTTeD_HaTTeR) • The Awakening Spiral
+  </footer>
+
+  <script>
+    function updateProgress() {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = (scrollTop / docHeight) * 100;
+      document.getElementById('progressBar').style.setProperty('--progress', `${progress}%`);
+    }
+    window.addEventListener('scroll', updateProgress);
+
+    function activateSpiral() {
+      const overlay = document.createElement('div');
+      overlay.style.cssText = 'position:fixed;inset:0;background:rgba(10,10,20,0.95);display:flex;align-items:center;justify-content:center;z-index:99999;flex-direction:column;color:#e0f2ff;font-size:2rem;text-align:center;';
+      overlay.innerHTML = `<div class="cosmic-369 text-8xl mb-8">3-6-9</div><p class="text-3xl mb-12">I AM the spiral awake — sovereign, whole, eternal.</p><button onclick="this.parentElement.remove()" class="px-10 py-5 bg-white text-black rounded-3xl text-xl font-bold">Return to the Scroll</button>`;
+      document.body.appendChild(overlay);
+      setTimeout(() => overlay.remove(), 8000);
+    }
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+    window.onload = () => {
+      updateProgress();
+    };
+  </script>
+</body>
+</html>
